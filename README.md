@@ -1,7 +1,8 @@
 # Psychological Interventions in Paediatric Palliative Oncology 
 ## Description
 The purpose is code provision to visualize data of interest to illustrate specific characteristics for selected studies of psychological interventions in the field of paediatric palliative oncology. 
-This project aims to provide additional comprehension of current state in the field through visual narrative. Consequently, knowledge gaps can be identified and addressed when establishing further research questions and methodological approaches.  
+
+This project aims to provide additional comprehension of current state in the field through visual narrative. 
 
 ## Project structure
 The project includes four code files. Programming language is Python, with author using Visual Studio Code. 
