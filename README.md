@@ -1,9 +1,9 @@
-##Psychological Interventions in Paediatric Palliative Oncology 
-#Description
+### Psychological Interventions in Paediatric Palliative Oncology 
+## Description
 The purpose is code provision to visualize data of interest to illustrate specific characteristics for selected studies of psychological interventions in the field of paediatric palliative oncology. 
 This project aims to provide additional comprehension of current state in the field through visual narrative. Consequently, knowledge gaps can be identified and addressed when establishing further research questions and methodological approaches.  
 
-#Project structure
+## Project structure
 The project includes four code files. Programming language is Python, with author using Visual Studio Code. 
 1)	cleanup_code
 Code to clean up the data and prepare it for use. 
@@ -15,13 +15,13 @@ Code to create a boxplot to illustrate the answer to the question: Do the studie
 Code to create a worldmap to illustrate the answer to the question: Where have the reported studies been conducted?
 
 
-#Dataset 
-#Source
+## Dataset 
+# Source
 The dataset is based on extracted data from two published systematic reviews, combined into one csv. file.
 [1] Álvarez-Pérez, Y., Duarte-Díaz, A., Rivero-Santana, A., Abrante-Luis, A., Carreras, B., Infante-Ventura, D., Ramos-García, V., Herrera-Ramos, E., Marrero Gómez, J. L., Torres-Castaño, A., & Perestelo-Pérez, L. (2026). Effectiveness of psychological interventions for children eligible for pediatric palliative care: systematic review and meta-analysis. BMC pediatrics, 26(1), 246. https://doi.org/10.1186/s12887-026-06589-w
 [2] Álvarez-Pérez, Y., Duarte-Díaz, A., Rivero-Santana, A., Abrante-Luis, A., Carreras, B., Infante-Ventura, D., Ramos-García, V., Torres-Castaño, A., Herrera-Ramos, E., Marrero Gómez, J. L., & Perestelo-Pérez, L. (2026). Effectiveness of psychological interventions for parents of children eligible for paediatric palliative care: a systematic review and meta-analysis. Frontiers in psychology, 17, 1775937. https://doi.org/10.3389/fpsyg.2026.1775937
 
-List of extracted variables:
+# List of extracted variables:
 -	study [authors of the study]
 -	year [year when the study was published]
 -	participant [on which population the study focuses; two options are possible: (1) child (2) parent]
@@ -45,6 +45,6 @@ List of extracted variables:
 -	outcome [names of studied outcomes]
 -	number_of_outcomes [number of studied outcomes stated that the study focused on]
 
-#Acknowledgments 
+## Acknowledgments 
 
 
