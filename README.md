@@ -5,14 +5,14 @@ This project aims to provide additional comprehension of current state in the fi
 
 ## Project structure
 The project includes four code files. Programming language is Python, with author using Visual Studio Code. 
-1)	cleanup_code
-Code to clean up the data and prepare it for use. 
-2)	countplot_code
-Code to create a countplot to illustrate the answer to the question: Is there a difference in overall risk of bias for studies conducted categorized by participant type? 
-3)	boxplot_code
-Code to create a boxplot to illustrate the answer to the question: Do the studies vary across different settings throughout the years?
-4)	worldmap_code 
-Code to create a worldmap to illustrate the answer to the question: Where have the reported studies been conducted?
+1)	cleanup_code.ipynb: 
+code to clean up the data and prepare it for use. 
+2)	countplot_code.ipynb: 
+code to create a countplot to illustrate the answer to the question: Is there a difference in overall risk of bias for studies conducted categorized by participant type? 
+3)	boxplot_code.ipynb:
+code to create a boxplot to illustrate the answer to the question: Do the studies vary across different settings throughout the years?
+4)	worldmap_code.ipynb: 
+code to create a worldmap to illustrate the answer to the question: Where have the reported studies been conducted?
 
 
 ## Dataset 
@@ -28,22 +28,16 @@ The dataset is based on extracted data from two published systematic reviews, co
 -	year [year when the study was published]
 -	participant [on which population the study focuses; two options are possible: (1) child (2) parent]
 -	domain1: random sequence generation (selection bias)
-
  [three scores are given; -1 = high risk of bias, 0 = uncertain risk, 1 = low risk of bias]
 -	domain2: risk of bias due to deviations from the intended interventions
-
 [three scores are given; -1 = high risk of bias, 0 = uncertain risk, 1 = low risk of bias]
 -	domain3: risk of bias due to missing outcome data
-
 [three scores are given; -1 = high risk of bias, 0 = uncertain risk, 1 = low risk of bias]
 -	domain4: risk of bias in measurement of the outcome
-
 [three scores are given; -1 = high risk of bias, 0 = uncertain risk, 1 = low risk of bias]
 -	domain5: risk of bias in selection of reported results
-
 [three scores are given; -1 = high risk of bias, 0 = uncertain risk, 1 = low risk of bias]
 -	overall_risk_of_bias
-
  [three scores are given; -1 = high risk of bias, 0 = uncertain risk, 1 = low risk of bias]
 -	intervention [what kind of intervention(s) are applied in the study]
 -	setting [in which setting was the study conducted as stated for the study; three options: (1) hospital, (2) hospital and home, (3) home (hospice)]
