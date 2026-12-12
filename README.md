@@ -17,7 +17,7 @@ Code to create a worldmap to illustrate the answer to the question: Where have t
 
 #Dataset 
 #Source
-#The dataset is based on extracted data from two published systematic reviews, combined into one csv. file.
+The dataset is based on extracted data from two published systematic reviews, combined into one csv. file.
 [1] Álvarez-Pérez, Y., Duarte-Díaz, A., Rivero-Santana, A., Abrante-Luis, A., Carreras, B., Infante-Ventura, D., Ramos-García, V., Herrera-Ramos, E., Marrero Gómez, J. L., Torres-Castaño, A., & Perestelo-Pérez, L. (2026). Effectiveness of psychological interventions for children eligible for pediatric palliative care: systematic review and meta-analysis. BMC pediatrics, 26(1), 246. https://doi.org/10.1186/s12887-026-06589-w
 [2] Álvarez-Pérez, Y., Duarte-Díaz, A., Rivero-Santana, A., Abrante-Luis, A., Carreras, B., Infante-Ventura, D., Ramos-García, V., Torres-Castaño, A., Herrera-Ramos, E., Marrero Gómez, J. L., & Perestelo-Pérez, L. (2026). Effectiveness of psychological interventions for parents of children eligible for paediatric palliative care: a systematic review and meta-analysis. Frontiers in psychology, 17, 1775937. https://doi.org/10.3389/fpsyg.2026.1775937
 
@@ -45,10 +45,6 @@ List of extracted variables:
 -	outcome [names of studied outcomes]
 -	number_of_outcomes [number of studied outcomes stated that the study focused on]
 
+#Acknowledgments 
 
-Questions to answer in a README file: 
-
-1) what the project does
-2) why is the project useful - how do you use it
-3) why does this project matter
 
