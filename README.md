@@ -28,16 +28,22 @@ The dataset is based on extracted data from two published systematic reviews, co
 -	year [year when the study was published]
 -	participant [on which population the study focuses; two options are possible: (1) child (2) parent]
 -	domain1: random sequence generation (selection bias)
+
  [three scores are given; -1 = high risk of bias, 0 = uncertain risk, 1 = low risk of bias]
 -	domain2: risk of bias due to deviations from the intended interventions
+
 [three scores are given; -1 = high risk of bias, 0 = uncertain risk, 1 = low risk of bias]
 -	domain3: risk of bias due to missing outcome data
+
 [three scores are given; -1 = high risk of bias, 0 = uncertain risk, 1 = low risk of bias]
 -	domain4: risk of bias in measurement of the outcome
+
 [three scores are given; -1 = high risk of bias, 0 = uncertain risk, 1 = low risk of bias]
 -	domain5: risk of bias in selection of reported results
+
 [three scores are given; -1 = high risk of bias, 0 = uncertain risk, 1 = low risk of bias]
 -	overall_risk_of_bias
+
  [three scores are given; -1 = high risk of bias, 0 = uncertain risk, 1 = low risk of bias]
 -	intervention [what kind of intervention(s) are applied in the study]
 -	setting [in which setting was the study conducted as stated for the study; three options: (1) hospital, (2) hospital and home, (3) home (hospice)]
@@ -57,5 +63,6 @@ In case of citation, this is the recommended form: Gostenčnik, Z. (2026). Data 
 
 ## Acknowledgments 
 - The Dryad Team for README.md guideline 
+
 (https://blog.datadryad.org/2025/09/09/whats-in-a-readme-why-your-readme-matters-and-how-to-create-the-best-one-possible/?gad_source=1&gad_campaignid=23115845260&gbraid=0AAAAAo-wRmcgw5PjK-6MI4jpylJjN0kZy&gclid=Cj0KCQiA2rTYBhDKARIsAG12UamlAzcqu5TNfFm--vHIgZsRCbYnBoArfwo2eU33XmTqWvcrozaIOB0aAmfcEALw_wcB)
 
