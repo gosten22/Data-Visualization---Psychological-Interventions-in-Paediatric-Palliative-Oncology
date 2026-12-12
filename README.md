@@ -1,9 +1,9 @@
-#Psychological Interventions in Paediatric Palliative Oncology 
-##Description
+##Psychological Interventions in Paediatric Palliative Oncology 
+#Description
 The purpose is code provision to visualize data of interest to illustrate specific characteristics for selected studies of psychological interventions in the field of paediatric palliative oncology. 
 This project aims to provide additional comprehension of current state in the field through visual narrative. Consequently, knowledge gaps can be identified and addressed when establishing further research questions and methodological approaches.  
 
-##Dataset 
+#Dataset 
 Source
 The dataset is based on extracted data from two published systematic reviews, combined into one csv. file.
 [1] Álvarez-Pérez, Y., Duarte-Díaz, A., Rivero-Santana, A., Abrante-Luis, A., Carreras, B., Infante-Ventura, D., Ramos-García, V., Herrera-Ramos, E., Marrero Gómez, J. L., Torres-Castaño, A., & Perestelo-Pérez, L. (2026). Effectiveness of psychological interventions for children eligible for pediatric palliative care: systematic review and meta-analysis. BMC pediatrics, 26(1), 246. https://doi.org/10.1186/s12887-026-06589-w
