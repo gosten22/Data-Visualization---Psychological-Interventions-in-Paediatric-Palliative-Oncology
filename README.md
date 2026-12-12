@@ -4,7 +4,7 @@ The purpose is code provision to visualize data of interest to illustrate specif
 This project aims to provide additional comprehension of current state in the field through visual narrative. Consequently, knowledge gaps can be identified and addressed when establishing further research questions and methodological approaches.  
 
 #Project structure
-The project includes four code files. 
+The project includes four code files. Programming language is Python, with author using Visual Studio Code. 
 1)	cleanup_code
 Code to clean up the data and prepare it for use. 
 2)	countplot_code
