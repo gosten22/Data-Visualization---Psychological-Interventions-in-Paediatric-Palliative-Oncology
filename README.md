@@ -3,9 +3,21 @@
 The purpose is code provision to visualize data of interest to illustrate specific characteristics for selected studies of psychological interventions in the field of paediatric palliative oncology. 
 This project aims to provide additional comprehension of current state in the field through visual narrative. Consequently, knowledge gaps can be identified and addressed when establishing further research questions and methodological approaches.  
 
+#Project structure
+The project includes four code files. 
+1)	cleanup_code
+Code to clean up the data and prepare it for use. 
+2)	countplot_code
+Code to create a countplot to illustrate the answer to the question: Is there a difference in overall risk of bias for studies conducted categorized by participant type? 
+3)	boxplot_code
+Code to create a boxplot to illustrate the answer to the question: Do the studies vary across different settings throughout the years?
+4)	worldmap_code 
+Code to create a worldmap to illustrate the answer to the question: Where have the reported studies been conducted?
+
+
 #Dataset 
-Source
-The dataset is based on extracted data from two published systematic reviews, combined into one csv. file.
+#Source
+#The dataset is based on extracted data from two published systematic reviews, combined into one csv. file.
 [1] Álvarez-Pérez, Y., Duarte-Díaz, A., Rivero-Santana, A., Abrante-Luis, A., Carreras, B., Infante-Ventura, D., Ramos-García, V., Herrera-Ramos, E., Marrero Gómez, J. L., Torres-Castaño, A., & Perestelo-Pérez, L. (2026). Effectiveness of psychological interventions for children eligible for pediatric palliative care: systematic review and meta-analysis. BMC pediatrics, 26(1), 246. https://doi.org/10.1186/s12887-026-06589-w
 [2] Álvarez-Pérez, Y., Duarte-Díaz, A., Rivero-Santana, A., Abrante-Luis, A., Carreras, B., Infante-Ventura, D., Ramos-García, V., Torres-Castaño, A., Herrera-Ramos, E., Marrero Gómez, J. L., & Perestelo-Pérez, L. (2026). Effectiveness of psychological interventions for parents of children eligible for paediatric palliative care: a systematic review and meta-analysis. Frontiers in psychology, 17, 1775937. https://doi.org/10.3389/fpsyg.2026.1775937
 
