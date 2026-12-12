@@ -1,8 +1,37 @@
-# class_project-
-A project to .. . 
-This is a new part of the project description that I am writing. 
-So, the main question: what do I want to put into my README description for the project? 
-What did I learn - I didn't click the correct README - I was inside Github and not specifically for the class_project 
+#Psychological Interventions in Paediatric Palliative Oncology 
+##Description
+The purpose is code provision to visualize data of interest to illustrate specific characteristics for selected studies of psychological interventions in the field of paediatric palliative oncology. 
+This project aims to provide additional comprehension of current state in the field through visual narrative. Consequently, knowledge gaps can be identified and addressed when establishing further research questions and methodological approaches.  
+
+##Dataset 
+Source
+The dataset is based on extracted data from two published systematic reviews, combined into one csv. file.
+[1] Álvarez-Pérez, Y., Duarte-Díaz, A., Rivero-Santana, A., Abrante-Luis, A., Carreras, B., Infante-Ventura, D., Ramos-García, V., Herrera-Ramos, E., Marrero Gómez, J. L., Torres-Castaño, A., & Perestelo-Pérez, L. (2026). Effectiveness of psychological interventions for children eligible for pediatric palliative care: systematic review and meta-analysis. BMC pediatrics, 26(1), 246. https://doi.org/10.1186/s12887-026-06589-w
+[2] Álvarez-Pérez, Y., Duarte-Díaz, A., Rivero-Santana, A., Abrante-Luis, A., Carreras, B., Infante-Ventura, D., Ramos-García, V., Torres-Castaño, A., Herrera-Ramos, E., Marrero Gómez, J. L., & Perestelo-Pérez, L. (2026). Effectiveness of psychological interventions for parents of children eligible for paediatric palliative care: a systematic review and meta-analysis. Frontiers in psychology, 17, 1775937. https://doi.org/10.3389/fpsyg.2026.1775937
+
+List of extracted variables:
+-	study [authors of the study]
+-	year [year when the study was published]
+-	participant [on which population the study focuses; two options are possible: (1) child (2) parent]
+-	domain1: random sequence generation (selection bias)
+ [three scores are given; -1 = high risk of bias, 0 = uncertain risk, 1 = low risk of bias]
+-	domain2: risk of bias due to deviations from the intended interventions
+[three scores are given; -1 = high risk of bias, 0 = uncertain risk, 1 = low risk of bias]
+-	domain3: risk of bias due to missing outcome data
+[three scores are given; -1 = high risk of bias, 0 = uncertain risk, 1 = low risk of bias]
+-	domain4: risk of bias in measurement of the outcome
+[three scores are given; -1 = high risk of bias, 0 = uncertain risk, 1 = low risk of bias]
+-	domain5: risk of bias in selection of reported results
+[three scores are given; -1 = high risk of bias, 0 = uncertain risk, 1 = low risk of bias]
+-	overall_risk_of_bias
+ [three scores are given; -1 = high risk of bias, 0 = uncertain risk, 1 = low risk of bias]
+-	intervention [what kind of intervention(s) are applied in the study]
+-	setting [in which setting was the study conducted as stated for the study; three options: (1) hospital, (2) hospital and home, (3) home (hospice)]
+-	country [country stated in the reference of the study]
+-	scales [acronyms of applied scales]
+-	number_of_scales [number of scales applied when measuring the outcomes]
+-	outcome [names of studied outcomes]
+-	number_of_outcomes [number of studied outcomes stated that the study focused on]
 
 
 Questions to answer in a README file: 
