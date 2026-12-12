@@ -51,10 +51,11 @@ The dataset is based on extracted data from two published systematic reviews, co
 
 The author of the data visualization project Psychological Interventions in Paediatric Palliative Oncology is Zoja Gostenčnik.
 
-Contributions and collaborations to further understand and consequently improve methodological structure of the studies in the field of paediatric palliative oncology are highly welcomed. Contributions can be made by contacting the author thoruhg email: gostencnikzoja@gmail.com. 
+Contributions and collaborations to further understand and consequently improve methodological structure of the studies in the field of paediatric palliative oncology are highly welcomed. Contributions can be made by contacting the author through email: gostencnikzoja@gmail.com. 
 
 In case of citation, this is the recommended form: Gostenčnik, Z. (2026). Data visualization: Psychological Interventions in Paediatric Palliative Oncology. 
 
 ## Acknowledgments 
-
+- The Dryad Team for README.md guideline 
+(https://blog.datadryad.org/2025/09/09/whats-in-a-readme-why-your-readme-matters-and-how-to-create-the-best-one-possible/?gad_source=1&gad_campaignid=23115845260&gbraid=0AAAAAo-wRmcgw5PjK-6MI4jpylJjN0kZy&gclid=Cj0KCQiA2rTYBhDKARIsAG12UamlAzcqu5TNfFm--vHIgZsRCbYnBoArfwo2eU33XmTqWvcrozaIOB0aAmfcEALw_wcB)
 
