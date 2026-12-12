@@ -47,6 +47,14 @@ The dataset is based on extracted data from two published systematic reviews, co
 -	outcome [names of studied outcomes]
 -	number_of_outcomes [number of studied outcomes stated that the study focused on]
 
+## Authorship
+
+The author of the data visualization project Psychological Interventions in Paediatric Palliative Oncology is Zoja Gostenčnik.
+
+Contributions and collaborations to further understand and consequently improve methodological structure of the studies in the field of paediatric palliative oncology are highly welcomed. Contributions can be made by contacting the author thoruhg email: gostencnikzoja@gmail.com. 
+
+In case of citation, this is the recommended form: Gostenčnik, Z. (2026). Data visualization: Psychological Interventions in Paediatric Palliative Oncology. 
+
 ## Acknowledgments 
 
 
