@@ -15,7 +15,7 @@ code to create a countplot to illustrate the answer to the question: Is there a 
 2_five_riskofbias_domains_countplot_code.ipynb:
 code to create a countplot to illustrate the answer to the question: What values are the attributed to individual Risk of Bias domains?
 
-3_setting variation_through_the_years_boxplot_code.ipynb:
+3_setting_variation_through_the_years_boxplot_code.ipynb:
 code to create a boxplot to illustrate the answer to the question: Do the studies vary across different settings throughout the years? 
 
 4_worldmap_code.ipynb: 
