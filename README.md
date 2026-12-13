@@ -2,7 +2,9 @@
 ## Description
 The purpose is code provision to visualize data of interest to illustrate specific characteristics for selected studies of psychological interventions in the field of paediatric palliative oncology. 
 
-This project aims to provide additional comprehension of current state in the field through visual narrative. 
+The aim is to provide additional comprehension of current state in the field through visual narrative. 
+
+The project has been created as an exam for PSY-3035 Programming and Data Visualization for Researchers at UiT The Arctic University of Norway. 
 
 ## Project structure
 The project includes four code files. Programming language is Python, with author using Visual Studio Code. 
