@@ -5,7 +5,7 @@ The purpose is code provision to visualize data of interest to illustrate specif
 This project aims to provide additional comprehension of current state in the field through visual narrative. 
 
 ## Project structure
-The project includes three code files. Programming language is Python, with author using Visual Studio Code. 
+The project includes four code files. Programming language is Python, with author using Visual Studio Code. 
 
 1_overall_riskofbias_countplot_code.ipynb: 
 code to create a countplot to illustrate the answer to the question: Is there a difference in overall risk of bias for studies conducted categorized by participant type?
