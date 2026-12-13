@@ -1,4 +1,4 @@
-# Psychological Interventions in Paediatric Palliative Oncology 
+# Data Visualization: Psychological Interventions in Paediatric Palliative Oncology 
 ## Description
 The purpose is code provision to visualize data of interest to illustrate specific characteristics for selected studies of psychological interventions in the field of paediatric palliative oncology. 
 
