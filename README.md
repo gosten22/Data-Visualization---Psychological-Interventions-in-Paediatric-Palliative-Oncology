@@ -6,11 +6,13 @@ This project aims to provide additional comprehension of current state in the fi
 
 ## Project structure
 The project includes three code files. Programming language is Python, with author using Visual Studio Code. 
-1)	countplot_code.ipynb: 
-code to create a countplot to illustrate the answer to the question: Is there a difference in overall risk of bias for studies conducted categorized by participant type? 
-2)	boxplot_code.ipynb:
-code to create a boxplot to illustrate the answer to the question: Do the studies vary across different settings throughout the years?
-3)	worldmap_code.ipynb: 
+1_overall_riskofbias_countplot_code.ipynb: 
+code to create a countplot to illustrate the answer to the question: Is there a difference in overall risk of bias for studies conducted categorized by participant type?
+2_five_riskofbias_domains_countplot_code.ipynb:
+code to create a countplot to illustrate the answer to the question: What values are the attributed to individual Risk of Bias domains?
+3_setting variation_through_the_years_boxplot_code.ipynb:
+code to create a boxplot to illustrate the answer to the question: Do the studies vary across different settings throughout the years? 
+4_worldmap_code.ipynb: 
 code to create a worldmap to illustrate the answer to the question: Where have the reported studies been conducted?
 
 
