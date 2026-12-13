@@ -54,7 +54,7 @@ The author of the data visualization project Psychological Interventions in Paed
 
 Contributions and collaborations to further understand and consequently improve methodological structure of the studies in the field of paediatric palliative oncology are highly welcomed. Contributions can be made by contacting the author through email: gostencnikzoja@gmail.com. 
 
-In case of citation, this is the recommended form: Gostenčnik, Z. (2026). Data visualization: Psychological Interventions in Paediatric Palliative Oncology. 
+In case of citation, this is the recommended form: Gostenčnik, Z. (2026). Data visualization: Psychological Interventions in Paediatric Palliative Oncology. https://github.com/gosten22/Data-Visualization---Psychological-Interventions-in-Paediatric-Palliative-Oncology
 
 ## Acknowledgments 
 - The Dryad Team for README.md guideline 
