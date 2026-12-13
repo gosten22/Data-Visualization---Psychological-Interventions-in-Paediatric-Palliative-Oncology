@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+- family-names: "Gostenčnik"
+  given-names: "Zoja"
+  orcid: "https://orcid.org/0009-0004-2134-5195"
+title: "Data-Visualization---Psychological-Interventions-in-Paediatric-Palliative-Oncology"
+version: 1.0.0
+date-released: 2026-12-12
+url: "https://github.com/gosten22/Data-Visualization---Psychological-Interventions-in-Paediatric-Palliative-Oncology"
