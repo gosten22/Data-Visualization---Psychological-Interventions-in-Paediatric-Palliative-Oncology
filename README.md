@@ -63,9 +63,7 @@ Contributions and collaborations to further understand and consequently improve 
 In case of citation, this is the recommended form: Gostenčnik, Z. (2026). Data visualization: Psychological Interventions in Paediatric Palliative Oncology. https://github.com/gosten22/Data-Visualization---Psychological-Interventions-in-Paediatric-Palliative-Oncology
 
 ## Acknowledgments 
-- The Dryad Team for README.md guideline 
-
-(https://blog.datadryad.org/2025/09/09/whats-in-a-readme-why-your-readme-matters-and-how-to-create-the-best-one-possible/?gad_source=1&gad_campaignid=23115845260&gbraid=0AAAAAo-wRmcgw5PjK-6MI4jpylJjN0kZy&gclid=Cj0KCQiA2rTYBhDKARIsAG12UamlAzcqu5TNfFm--vHIgZsRCbYnBoArfwo2eU33XmTqWvcrozaIOB0aAmfcEALw_wcB)
+- The Dryad Team for README.md guideline (https://blog.datadryad.org/2025/09/09/whats-in-a-readme-why-your-readme-matters-and-how-to-create-the-best-one-possible/?gad_source=1&gad_campaignid=23115845260&gbraid=0AAAAAo-wRmcgw5PjK-6MI4jpylJjN0kZy&gclid=Cj0KCQiA2rTYBhDKARIsAG12UamlAzcqu5TNfFm--vHIgZsRCbYnBoArfwo2eU33XmTqWvcrozaIOB0aAmfcEALw_wcB)
 
 - code examples (https://seaborn.pydata.org/index.html)
 
