@@ -5,20 +5,18 @@ The purpose is code provision to visualize data of interest to illustrate specif
 This project aims to provide additional comprehension of current state in the field through visual narrative. 
 
 ## Project structure
-The project includes four code files. Programming language is Python, with author using Visual Studio Code. 
-1)	cleanup_code.ipynb: 
-code to clean up the data and prepare it for use. 
-2)	countplot_code.ipynb: 
+The project includes three code files. Programming language is Python, with author using Visual Studio Code. 
+1)	countplot_code.ipynb: 
 code to create a countplot to illustrate the answer to the question: Is there a difference in overall risk of bias for studies conducted categorized by participant type? 
-3)	boxplot_code.ipynb:
+2)	boxplot_code.ipynb:
 code to create a boxplot to illustrate the answer to the question: Do the studies vary across different settings throughout the years?
-4)	worldmap_code.ipynb: 
+3)	worldmap_code.ipynb: 
 code to create a worldmap to illustrate the answer to the question: Where have the reported studies been conducted?
 
 
 ## Dataset 
 ### Source
-The dataset is based on extracted data from two published systematic reviews, combined into one csv. file.
+The dataset is based on extracted data from two published systematic reviews, combined into one csv. file named dataset_final.csv.
 
 [1] Álvarez-Pérez, Y., Duarte-Díaz, A., Rivero-Santana, A., Abrante-Luis, A., Carreras, B., Infante-Ventura, D., Ramos-García, V., Herrera-Ramos, E., Marrero Gómez, J. L., Torres-Castaño, A., & Perestelo-Pérez, L. (2026). Effectiveness of psychological interventions for children eligible for pediatric palliative care: systematic review and meta-analysis. BMC pediatrics, 26(1), 246. https://doi.org/10.1186/s12887-026-06589-w
 
