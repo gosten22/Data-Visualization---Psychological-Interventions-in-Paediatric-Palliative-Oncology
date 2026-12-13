@@ -67,4 +67,7 @@ In case of citation, this is the recommended form: Gostenčnik, Z. (2026). Data 
 
 (https://blog.datadryad.org/2025/09/09/whats-in-a-readme-why-your-readme-matters-and-how-to-create-the-best-one-possible/?gad_source=1&gad_campaignid=23115845260&gbraid=0AAAAAo-wRmcgw5PjK-6MI4jpylJjN0kZy&gclid=Cj0KCQiA2rTYBhDKARIsAG12UamlAzcqu5TNfFm--vHIgZsRCbYnBoArfwo2eU33XmTqWvcrozaIOB0aAmfcEALw_wcB)
 
-- code writing https://seaborn.pydata.org/index.html
+- code examples (https://seaborn.pydata.org/index.html)
+
+- worldmap plot example
+  (https://medium.com/ambee-air-quality-blog/plotting-geographical-data-in-python-e39a6969c48b)
