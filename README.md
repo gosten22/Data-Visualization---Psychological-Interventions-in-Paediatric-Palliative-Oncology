@@ -16,7 +16,7 @@ code to create a worldmap to illustrate the answer to the question: Where have t
 
 ## Dataset 
 ### Source
-The dataset is based on extracted data from two published systematic reviews, combined into one csv. file named dataset_final.csv.
+The dataset is based on extracted data from two published systematic reviews, combined into one csv. file named dataset_final.csv. Data has been extracted for studies that focused on paediatric patients with a cancer diagnosis or parents of paediatric patients with a cancer diagnosis. 
 
 [1] Álvarez-Pérez, Y., Duarte-Díaz, A., Rivero-Santana, A., Abrante-Luis, A., Carreras, B., Infante-Ventura, D., Ramos-García, V., Herrera-Ramos, E., Marrero Gómez, J. L., Torres-Castaño, A., & Perestelo-Pérez, L. (2026). Effectiveness of psychological interventions for children eligible for pediatric palliative care: systematic review and meta-analysis. BMC pediatrics, 26(1), 246. https://doi.org/10.1186/s12887-026-06589-w
 
