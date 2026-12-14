@@ -15,7 +15,7 @@ code to create a countplot to illustrate the answer to the question: Is there a 
 2_five_riskofbias_domains_countplot_code.ipynb:
 code to create a countplot to illustrate the answer to the question: What values are the attributed to individual Risk of Bias domains?
 
-3_setting variation_through_the_years_boxplot_code.ipynb:
+3_setting_variation_through_the_years_boxplot_code.ipynb:
 code to create a boxplot to illustrate the answer to the question: Do the studies vary across different settings throughout the years? 
 
 4_worldmap_code.ipynb: 
@@ -56,14 +56,24 @@ The dataset is based on extracted data from two published systematic reviews, co
 
 ## Authorship
 
-The author of the data visualization project Data Visualization: Psychological Interventions in Paediatric Palliative Oncology is Zoja Gostenčnik.
+The author of the project is Zoja Gostenčnik.
 
 Contributions and collaborations to further understand and consequently improve methodological structure of the studies in the field of paediatric palliative oncology are highly welcomed. Contributions can be made by contacting the author through email: gostencnikzoja@gmail.com. 
 
 In case of citation, this is the recommended form: Gostenčnik, Z. (2026). Data visualization: Psychological Interventions in Paediatric Palliative Oncology. https://github.com/gosten22/Data-Visualization---Psychological-Interventions-in-Paediatric-Palliative-Oncology
 
+## AI statement
+
+Human-created: conceptualization of the data visualization project and research questions, identification of data sources, manual extraction of the data from the articles and creation of the dataset, conceptualization of data visuals and identification of published code writing resources (mentioned in acknowledgments). 
+Use of ChatUiT for understanding and learning code debugging. 
+The author takes full responsibility for the created work. 
+
 ## Acknowledgments 
-- The Dryad Team for README.md guideline 
+- The Dryad Team for README.md guideline (https://blog.datadryad.org/2025/09/09/whats-in-a-readme-why-your-readme-matters-and-how-to-create-the-best-one-possible/?gad_source=1&gad_campaignid=23115845260&gbraid=0AAAAAo-wRmcgw5PjK-6MI4jpylJjN0kZy&gclid=Cj0KCQiA2rTYBhDKARIsAG12UamlAzcqu5TNfFm--vHIgZsRCbYnBoArfwo2eU33XmTqWvcrozaIOB0aAmfcEALw_wcB)
 
-(https://blog.datadryad.org/2025/09/09/whats-in-a-readme-why-your-readme-matters-and-how-to-create-the-best-one-possible/?gad_source=1&gad_campaignid=23115845260&gbraid=0AAAAAo-wRmcgw5PjK-6MI4jpylJjN0kZy&gclid=Cj0KCQiA2rTYBhDKARIsAG12UamlAzcqu5TNfFm--vHIgZsRCbYnBoArfwo2eU33XmTqWvcrozaIOB0aAmfcEALw_wcB)
+- Code Examples (https://seaborn.pydata.org/index.html)
 
+- Code Examples (https://pandas.pydata.org/docs/index.html)
+
+- Pareekshith Katti: Worldmap Plot Code Example
+  (https://medium.com/ambee-air-quality-blog/plotting-geographical-data-in-python-e39a6969c48b)
