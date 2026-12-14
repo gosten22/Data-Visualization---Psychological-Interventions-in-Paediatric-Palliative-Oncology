@@ -56,7 +56,7 @@ The dataset is based on extracted data from two published systematic reviews, co
 
 ## Authorship
 
-The project is created by Zoja Gostenčnik.
+The author of the project is Zoja Gostenčnik.
 
 Contributions and collaborations to further understand and consequently improve methodological structure of the studies in the field of paediatric palliative oncology are highly welcomed. Contributions can be made by contacting the author through email: gostencnikzoja@gmail.com. 
 
